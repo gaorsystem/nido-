@@ -1,0 +1,6 @@
+{
+  "name": "nido — Muebles y hogar",
+  "description": "Catálogo minimalista de muebles de líneas limpias para espacios que respiran. Elige el color y pide por WhatsApp. Entrega en Huancayo y envíos a provincias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
